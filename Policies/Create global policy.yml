@@ -1,0 +1,28 @@
+info:
+  name: Create global policy
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/global/policies"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Gatekeeper enabled",
+        "query": "SELECT 1 FROM gatekeeper WHERE assessments_enabled = 1;",
+        "description": "Checks if gatekeeper is enabled on macOS devices",
+        "resolution": "Fix with these steps...",
+        "platform": "darwin",
+        "critical": false
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Creates a global policy.

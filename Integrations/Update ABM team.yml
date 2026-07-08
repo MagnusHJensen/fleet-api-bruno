@@ -1,0 +1,19 @@
+info:
+  name: Update ABM team
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: "{{base_url}}/fleet/ab_tokens/:id/fleets"
+  params:
+    - name: id
+      value: "7"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

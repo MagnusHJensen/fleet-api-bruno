@@ -1,0 +1,26 @@
+info:
+  name: Get MDM command results
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{base_url}}/fleet/commands/results"
+  params:
+    - name: command_uuid
+      value: 673c2282-1a06-4594-af69-4e25f74c1407
+      type: query
+      disabled: true
+    - name: host_identifier
+      value: "9479"
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Returns results for an MDM command.

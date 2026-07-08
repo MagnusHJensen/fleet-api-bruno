@@ -1,0 +1,21 @@
+info:
+  name: Delete configuration profile
+  type: http
+  seq: 6
+
+http:
+  method: DELETE
+  url: "{{base_url}}/api/v1/fleet/configuration_profiles/:profile_uuid"
+  params:
+    - name: profile_uuid
+      value: uuid
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Deletes a configuration profile.

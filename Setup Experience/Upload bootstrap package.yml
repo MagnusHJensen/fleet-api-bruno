@@ -1,0 +1,26 @@
+info:
+  name: Upload bootstrap package
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/bootstrap"
+  body:
+    type: multipart-form
+    data:
+      - name: package
+        type: file
+        value: []
+      - name: team_id
+        type: text
+        value: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Uploads a bootstrap package.

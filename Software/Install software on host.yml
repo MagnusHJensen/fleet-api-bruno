@@ -1,0 +1,24 @@
+info:
+  name: Install software on host
+  type: http
+  seq: 19
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/software/:software_title_id/install"
+  params:
+    - name: id
+      value: "1"
+      type: path
+    - name: software_title_id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Installs software on a host.

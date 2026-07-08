@@ -1,0 +1,26 @@
+info:
+  name: Upload setup experience script
+  type: http
+  seq: 17
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/setup_experience/script"
+  body:
+    type: multipart-form
+    data:
+      - name: script
+        type: file
+        value: []
+      - name: team_id
+        type: text
+        value: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Uploads a setup experience script.

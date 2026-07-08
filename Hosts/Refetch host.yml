@@ -1,0 +1,21 @@
+info:
+  name: Refetch host
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/refetch"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Flags the host details to be refetched the next time it checks in.

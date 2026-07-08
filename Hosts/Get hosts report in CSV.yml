@@ -1,0 +1,33 @@
+info:
+  name: Get hosts report in CSV
+  type: http
+  seq: 20
+
+http:
+  method: GET
+  url: "{{base_url}}/api/v1/fleet/hosts/report?format=csv"
+  params:
+    - name: format
+      value: csv
+      type: query
+    - name: columns
+      value: hostname,primary_ip,platform
+      type: query
+      disabled: true
+    - name: label_id
+      value: ""
+      type: query
+      disabled: true
+    - name: team_id
+      value: ""
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Returns a CSV report of hosts.

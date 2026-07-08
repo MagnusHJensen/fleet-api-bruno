@@ -1,0 +1,24 @@
+info:
+  name: Uninstall software from host
+  type: http
+  seq: 20
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/software/:software_title_id/uninstall"
+  params:
+    - name: id
+      value: "1"
+      type: path
+    - name: software_title_id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Uninstalls software from a host.

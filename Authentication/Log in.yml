@@ -1,0 +1,24 @@
+info:
+  name: Log in
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/login"
+  body:
+    type: json
+    data: |-
+      {
+        "email": "janedoe@example.com",
+        "password": "VArCjNW7CfsxGp67"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Authenticates the user with the specified credentials. Use the token returned from this endpoint to authenticate further API requests.

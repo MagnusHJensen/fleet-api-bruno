@@ -1,0 +1,31 @@
+info:
+  name: App Config spec
+  type: http
+  seq: 26
+
+http:
+  method: PATCH
+  url: "{{base_url}}/fleet/config"
+  params:
+    - name: dry_run
+      value: "true"
+      type: query
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+        "mdm": {
+          "setup_experience": {
+              "enable_create_local_admin_account": true,
+              "end_user_local_account_type": "none"
+          }
+        }  
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

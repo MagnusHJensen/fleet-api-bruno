@@ -1,0 +1,27 @@
+info:
+  name: Update invite
+  type: http
+  seq: 14
+
+http:
+  method: PATCH
+  url: "{{base_url}}/api/v1/fleet/invites/:id"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Updated Name"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Updates an invite.

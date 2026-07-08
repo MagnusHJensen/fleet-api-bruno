@@ -1,0 +1,42 @@
+info:
+  name: List queries
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/api/v1/fleet/queries"
+  params:
+    - name: page
+      value: "0"
+      type: query
+      disabled: true
+    - name: per_page
+      value: "20"
+      type: query
+      disabled: true
+    - name: order_key
+      value: ""
+      type: query
+      disabled: true
+    - name: order_direction
+      value: ""
+      type: query
+      disabled: true
+    - name: query
+      value: ""
+      type: query
+      disabled: true
+    - name: team_id
+      value: ""
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Lists all queries.

@@ -1,0 +1,25 @@
+info:
+  name: Delete software icon
+  type: http
+  seq: 11
+
+http:
+  method: DELETE
+  url: "{{base_url}}/api/v1/fleet/software/titles/:id/icon"
+  params:
+    - name: team_id
+      value: ""
+      type: query
+      disabled: true
+    - name: id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Deletes a software icon.

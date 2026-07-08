@@ -1,0 +1,17 @@
+info:
+  name: List ABM tokens
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{base_url}}/fleet/abm_tokens"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Lists Apple Business Manager tokens.

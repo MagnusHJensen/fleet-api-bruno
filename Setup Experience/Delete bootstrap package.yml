@@ -1,0 +1,21 @@
+info:
+  name: Delete bootstrap package
+  type: http
+  seq: 8
+
+http:
+  method: DELETE
+  url: "{{base_url}}/api/v1/fleet/bootstrap/:team_id"
+  params:
+    - name: team_id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Deletes a bootstrap package.

@@ -1,0 +1,25 @@
+info:
+  name: Update setup experience
+  type: http
+  seq: 10
+
+http:
+  method: PATCH
+  url: "{{base_url}}/fleet/setup_experience"
+  body:
+    type: json
+    data: |-
+      {
+        "team_id": 0,
+          "enable_create_local_admin_account": true,
+          "end_user_local_account_type": "standard"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Updates setup experience settings.

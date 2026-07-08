@@ -1,0 +1,7 @@
+info:
+  name: Commands (MDM)
+  type: folder
+  seq: 12
+
+request:
+  auth: inherit

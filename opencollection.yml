@@ -1,0 +1,43 @@
+opencollection: 1.0.0
+
+info:
+  name: Fleet REST API
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  auth:
+    type: bearer
+    token: "{{api_token}}"
+  variables:
+    - name: base_url
+      value: "{{BASE_URL}}"
+    - name: api_token
+      value: "{{API_TOKEN}}"
+
+docs:
+  content: |-
+    Fleet Device Management REST API Collection - Version 4.80
+
+    All API requests require API token authentication unless noted. Include the token in the Authorization header:
+
+    Authorization: Bearer <your token>
+  type: text/markdown
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git
+    presets:
+      request:
+        type: http

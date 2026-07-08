@@ -1,0 +1,26 @@
+info:
+  name: Create label
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/labels"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "My Label",
+        "query": "SELECT 1 FROM processes WHERE name = 'Slack';",
+        "description": "Hosts with Slack installed",
+        "platform": "darwin"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Creates a dynamic label.

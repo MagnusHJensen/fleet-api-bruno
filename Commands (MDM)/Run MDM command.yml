@@ -1,0 +1,24 @@
+info:
+  name: Run MDM command
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/fleet/commands/run"
+  body:
+    type: json
+    data: |-
+      {
+        "command": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHBsaXN0IFBVQkxJQyAiLS8vQXBwbGUvL0RURCBQTElTVCAxLjAvL0VOIiAiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZCI+CjxwbGlzdCB2ZXJzaW9uPSIxLjAiPgogICAgPGRpY3Q+CiAgICAgICAgPGtleT5Db21tYW5kPC9rZXk+CiAgICAgICAgPGRpY3Q+CiAgICAgICAgICAgIDxrZXk+TWFuYWdlZE9ubHk8L2tleT4KICAgICAgICAgICAgPGZhbHNlIC8+CiAgICAgICAgICAgIDxrZXk+UmVxdWVzdFR5cGU8L2tleT4KICAgICAgICAgICAgPHN0cmluZz5DZXJ0aWZpY2F0ZUxpc3Q8L3N0cmluZz4KICAgICAgICA8L2RpY3Q+CiAgICAgICAgPGtleT5Db21tYW5kVVVJRDwva2V5PgogICAgICAgIDxzdHJpbmc+MDAwMV9DZXJ0aWZpY2F0ZUxpc3Q8L3N0cmluZz4KICAgIDwvZGljdD4KPC9wbGlzdD4=",
+        "host_uuids": ["9F2CBFAC-D79E-5CCC-8E30-DB0D7B7A867F"]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Runs an MDM command on hosts.

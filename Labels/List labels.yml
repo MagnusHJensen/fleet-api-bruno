@@ -1,0 +1,34 @@
+info:
+  name: List labels
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{base_url}}/api/v1/fleet/labels"
+  params:
+    - name: page
+      value: "0"
+      type: query
+      disabled: true
+    - name: per_page
+      value: "20"
+      type: query
+      disabled: true
+    - name: order_key
+      value: ""
+      type: query
+      disabled: true
+    - name: order_direction
+      value: ""
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Returns all labels.

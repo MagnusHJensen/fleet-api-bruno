@@ -1,0 +1,21 @@
+info:
+  name: Turn off host's MDM
+  type: http
+  seq: 11
+
+http:
+  method: DELETE
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/mdm"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Turns off MDM for the specified host.

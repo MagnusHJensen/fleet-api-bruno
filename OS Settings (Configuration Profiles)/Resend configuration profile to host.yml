@@ -1,0 +1,24 @@
+info:
+  name: Resend configuration profile to host
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/configuration_profiles/:profile_uuid/resend"
+  params:
+    - name: id
+      value: "1"
+      type: path
+    - name: profile_uuid
+      value: uuid
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Resends a configuration profile to a host.

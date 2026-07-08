@@ -1,0 +1,26 @@
+info:
+  name: Add App Store app
+  type: http
+  seq: 13
+
+http:
+  method: POST
+  url: "{{base_url}}/fleet/software/app_store_apps"
+  body:
+    type: json
+    data: |-
+      {
+        "app_store_id": "310633997",
+        "team_id": 1,
+        "self_service": false,
+        "labels_include_any": ["non-existing-label"]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Adds an App Store app.

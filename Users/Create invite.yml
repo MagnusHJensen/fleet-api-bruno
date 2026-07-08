@@ -1,0 +1,26 @@
+info:
+  name: Create invite
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/invites"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Jane Doe",
+        "email": "janedoe@example.com",
+        "global_role": "observer",
+        "teams": []
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Creates an invite.

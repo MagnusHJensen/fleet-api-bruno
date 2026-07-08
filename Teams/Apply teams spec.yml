@@ -1,0 +1,51 @@
+info:
+  name: Apply teams spec
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{base_url}}/fleet/spec/fleets"
+  params:
+    - name: dry_run
+      value: "true"
+      type: query
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+          "specs": [
+              {
+                  "name": "Gitops Team",
+                  "mdm": {
+                      "windows_updates": {
+
+                      }
+                      /* "ipados_updates": {
+                          "minimum_version": "26.3.1",
+                          "deadline": "2026-01-01"
+                      }, */
+                      /* "ipados_updates": {
+                          "deadline": "",
+                          "minimum_version": ""
+                      }, */
+                      /* "ios_updates": {
+                          "deadline": "",
+                          "minimum_version": ""
+                      },
+                      "macos_updates": {
+                          "deadline": "",
+                          "minimum_version": ""
+                      } */
+                  }
+              }
+          ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

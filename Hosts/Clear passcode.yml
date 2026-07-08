@@ -1,0 +1,21 @@
+info:
+  name: Clear passcode
+  type: http
+  seq: 27
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/clear_passcode"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Wipes a host.

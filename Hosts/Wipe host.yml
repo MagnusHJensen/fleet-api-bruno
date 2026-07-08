@@ -1,0 +1,21 @@
+info:
+  name: Wipe host
+  type: http
+  seq: 26
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/wipe"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Wipes a host.

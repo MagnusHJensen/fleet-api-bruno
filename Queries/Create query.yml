@@ -1,0 +1,26 @@
+info:
+  name: Create query
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/queries"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "My Query",
+        "query": "SELECT * FROM osquery_info;",
+        "description": "Returns osquery info",
+        "observer_can_run": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Creates a new query.

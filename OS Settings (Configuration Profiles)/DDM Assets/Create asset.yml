@@ -1,0 +1,24 @@
+info:
+  name: Create asset
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{base_url}}/fleet/assets"
+  body:
+    type: multipart-form
+    data:
+      - name: fleet_id
+        type: text
+        value: ""
+      - name: asset
+        type: file
+        value: []
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

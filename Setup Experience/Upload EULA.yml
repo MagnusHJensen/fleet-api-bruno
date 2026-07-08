@@ -1,0 +1,26 @@
+info:
+  name: Upload EULA
+  type: http
+  seq: 11
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/setup_experience/eula"
+  body:
+    type: multipart-form
+    data:
+      - name: eula
+        type: file
+        value: []
+      - name: team_id
+        type: text
+        value: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Uploads an EULA file.

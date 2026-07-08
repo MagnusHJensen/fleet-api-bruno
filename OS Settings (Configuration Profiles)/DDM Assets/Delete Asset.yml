@@ -1,0 +1,19 @@
+info:
+  name: Delete Asset
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{base_url}}/fleet/assets/:asset_uuid"
+  params:
+    - name: asset_uuid
+      value: ""
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

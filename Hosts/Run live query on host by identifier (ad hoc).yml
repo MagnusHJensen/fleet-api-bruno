@@ -1,0 +1,27 @@
+info:
+  name: Run live query on host by identifier (ad hoc)
+  type: http
+  seq: 34
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/identifier/:identifier/query"
+  params:
+    - name: identifier
+      value: hostname-or-uuid-or-serial
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "query": "SELECT * FROM osquery_info;"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Runs an ad hoc live query on a host by identifier.

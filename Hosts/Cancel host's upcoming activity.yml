@@ -1,0 +1,24 @@
+info:
+  name: Cancel host's upcoming activity
+  type: http
+  seq: 30
+
+http:
+  method: DELETE
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/activities/upcoming/:activity_id"
+  params:
+    - name: id
+      value: "1"
+      type: path
+    - name: activity_id
+      value: uuid
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Cancels an upcoming activity for a host.

@@ -1,0 +1,23 @@
+info:
+  name: Delete queries (batch)
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/queries/delete"
+  body:
+    type: json
+    data: |-
+      {
+        "ids": [1, 2, 3]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Deletes multiple queries.

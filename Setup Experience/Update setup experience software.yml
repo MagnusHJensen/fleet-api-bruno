@@ -1,0 +1,24 @@
+info:
+  name: Update setup experience software
+  type: http
+  seq: 16
+
+http:
+  method: PUT
+  url: "{{base_url}}/api/v1/fleet/setup_experience/software"
+  body:
+    type: json
+    data: |-
+      {
+        "team_id": 1,
+        "software_title_ids": [1, 2, 3]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Updates setup experience software.

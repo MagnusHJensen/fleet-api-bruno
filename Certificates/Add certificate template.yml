@@ -1,0 +1,26 @@
+info:
+  name: Add certificate template
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/certificates"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "wifi-certificate",
+        "team_id": 1,
+        "certificate_authority_id": 1,
+        "subject_name": "/CN=$FLEET_VAR_HOST_END_USER_IDP_USERNAME/OU=$FLEET_VAR_HOST_UUID/ST=$FLEET_VAR_HOST_HARDWARE_SERIAL"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Add a certificate template to deploy a certificate to all hosts on the team.

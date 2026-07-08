@@ -1,0 +1,24 @@
+info:
+  name: Run script
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/scripts/run"
+  body:
+    type: json
+    data: |-
+      {
+        "host_id": 1,
+        "script_id": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Runs a script on a host.

@@ -1,0 +1,30 @@
+info:
+  name: Translate IDs
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/translate"
+  body:
+    type: json
+    data: |-
+      {
+        "list": [
+          {
+            "type": "host",
+            "payload": {
+              "identifier": "hostname"
+            }
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Translates identifiers to IDs.

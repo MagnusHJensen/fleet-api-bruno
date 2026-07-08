@@ -1,0 +1,24 @@
+info:
+  name: Run script batch
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/scripts/run/batch"
+  body:
+    type: json
+    data: |-
+      {
+        "script_id": 1,
+        "host_ids": [1, 2, 3]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Runs a script on multiple hosts.

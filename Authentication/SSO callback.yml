@@ -1,0 +1,23 @@
+info:
+  name: SSO callback
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/sso/callback"
+  body:
+    type: json
+    data: |-
+      {
+        "SAMLResponse": "<SAML response from IdP>"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Callback endpoint for identity provider SAML assertions.

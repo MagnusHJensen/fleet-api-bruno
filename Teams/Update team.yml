@@ -1,0 +1,32 @@
+info:
+  name: Update team
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: "{{base_url}}/fleet/fleets/:id"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "mdm": {
+          "macos_setup": {
+              "end_user_local_account_type": "admin",
+              "enable_create_local_admin_account": false
+          }
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Updates a team.

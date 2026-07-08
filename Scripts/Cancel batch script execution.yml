@@ -1,0 +1,21 @@
+info:
+  name: Cancel batch script execution
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{base_url}}/fleet/scripts/batch/:batch_execution_id/cancel"
+  params:
+    - name: batch_execution_id
+      value: fake-uuid
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Returns batch script execution details.

@@ -1,0 +1,42 @@
+info:
+  name: List software titles
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/api/v1/fleet/software/titles"
+  params:
+    - name: page
+      value: "0"
+      type: query
+      disabled: true
+    - name: per_page
+      value: "20"
+      type: query
+      disabled: true
+    - name: team_id
+      value: ""
+      type: query
+      disabled: true
+    - name: query
+      value: ""
+      type: query
+      disabled: true
+    - name: platform
+      value: ""
+      type: query
+      disabled: true
+    - name: vulnerable
+      value: ""
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Lists all software titles.

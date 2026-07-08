@@ -1,0 +1,29 @@
+info:
+  name: Search targets
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/targets"
+  body:
+    type: json
+    data: |-
+      {
+        "query": "search term",
+        "query_id": 1,
+        "selected": {
+          "hosts": [],
+          "labels": [],
+          "teams": []
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Searches for targets (hosts, labels, teams) for a query.

@@ -1,0 +1,58 @@
+info:
+  name: Batch apply configuration profiles
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{base_url}}/fleet/configuration_profiles/batch?fleet_id=1"
+  params:
+    - name: dry_run
+      value: "true"
+      type: query
+      disabled: true
+    - name: fleet_id
+      value: "1"
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+          "configuration_profiles": [
+              {
+                  "profile": "ewogICAgIlR5cGUiOiAiY29tLmFwcGxlLmNvbmZpZ3VyYXRpb24uc29mdHdhcmV1cGRhdGUuZW5mb3JjZW1lbnQuc3BlY2lmaWMiLAogICAgIklkZW50aWZpZXIiOiAiT1MgVXBkYXRlcyIsCiAgICAiUGF5bG9hZCI6IHsKICAgICAgICAiVGFyZ2V0T1NWZXJzaW9uIjogIjI2IgogICAgfQp9",
+                  "display_name": "OS Updates Apple",
+                  "labels_include_any": ["no-match-manual"],
+                  "labels_include_all": ["both-match-manual"]
+              },
+              {
+                  "profile": "ewogICAgIlR5cGUiOiAiY29tLmFwcGxlLmNvbmZpZ3VyYXRpb24uc29mdHdhcmV1cGRhdGUuZW5mb3JjZW1lbnQuc3BlY2lmaWMiLAogICAgIklkZW50aWZpZXIiOiAiT1MgVXBkYXRlcyAyIiwKICAgICJQYXlsb2FkIjogewogICAgICAgICJUYXJnZXRPU1ZlcnNpb24iOiAiMjYiCiAgICB9Cn0=",
+                  "display_name": "OS Updates Apple 2"
+              }
+          ]
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: before-request
+      code: |-
+        var body = {
+            "Profile": {
+                "Type": "com.apple.configuration.passcode.settings",
+                "Payload": {
+                    "MinimumLength": 4
+                }
+            },
+            "display_name": "Passcode DDM"
+        }
+
+        bru.setEnvVar("req_body", JSON.stringify(body))
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Batch applies configuration profiles.

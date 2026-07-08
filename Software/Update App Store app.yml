@@ -1,0 +1,28 @@
+info:
+  name: Update App Store app
+  type: http
+  seq: 14
+
+http:
+  method: PATCH
+  url: "{{base_url}}/api/v1/fleet/software/titles/:title_id/app_store_app"
+  params:
+    - name: title_id
+      value: "1"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "self_service": true,
+        "team_id": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Updates an App Store app.

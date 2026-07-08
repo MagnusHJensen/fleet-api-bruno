@@ -1,0 +1,27 @@
+info:
+  name: Update hosts' team by filter
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/transfer/filter"
+  body:
+    type: json
+    data: |-
+      {
+        "team_id": 1,
+        "filters": {
+          "status": "online",
+          "team_id": 2
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Transfers hosts matching filter criteria to a team.

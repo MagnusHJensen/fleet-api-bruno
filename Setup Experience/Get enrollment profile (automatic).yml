@@ -1,0 +1,22 @@
+info:
+  name: Get enrollment profile (automatic)
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{base_url}}/api/v1/fleet/enrollment_profiles/automatic"
+  params:
+    - name: team_id
+      value: ""
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Returns the automatic enrollment profile.

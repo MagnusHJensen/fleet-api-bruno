@@ -1,0 +1,25 @@
+info:
+  name: Create user (invite)
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/users"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Jane Doe",
+        "email": "janedoe@example.com",
+        "invite_token": "invite-token"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Creates a new user from an invite.

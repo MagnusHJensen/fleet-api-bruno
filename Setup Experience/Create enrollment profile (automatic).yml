@@ -1,0 +1,26 @@
+info:
+  name: Create enrollment profile (automatic)
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/enrollment_profiles/automatic"
+  body:
+    type: multipart-form
+    data:
+      - name: enrollment_profile
+        type: file
+        value: []
+      - name: team_id
+        type: text
+        value: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Creates an automatic enrollment profile.

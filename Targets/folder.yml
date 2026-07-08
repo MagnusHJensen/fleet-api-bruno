@@ -1,0 +1,7 @@
+info:
+  name: Targets
+  type: folder
+  seq: 19
+
+request:
+  auth: inherit

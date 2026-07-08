@@ -1,0 +1,29 @@
+info:
+  name: Update certificate authority (CA)
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{base_url}}/api/v1/fleet/certificate_authorities/:id"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "digicert": {
+          "certificate_common_name": "$FLEET_VAR_HOST_HARDWARE_SERIAL"
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Update a certificate authority configuration.

@@ -1,0 +1,27 @@
+info:
+  name: Remove labels from host
+  type: http
+  seq: 32
+
+http:
+  method: DELETE
+  url: "{{base_url}}/api/v1/fleet/hosts/:id/labels"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "labels": ["label1", "label2"]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Removes labels from a host.

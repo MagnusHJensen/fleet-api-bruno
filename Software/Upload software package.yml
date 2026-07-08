@@ -1,0 +1,41 @@
+info:
+  name: Upload software package
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/software/package"
+  body:
+    type: multipart-form
+    data:
+      - name: software
+        type: file
+        value: []
+      - name: team_id
+        type: text
+        value: ""
+      - name: install_script
+        type: text
+        value: ""
+      - name: pre_install_query
+        type: text
+        value: ""
+      - name: post_install_script
+        type: text
+        value: ""
+      - name: uninstall_script
+        type: text
+        value: ""
+      - name: self_service
+        type: text
+        value: "false"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Uploads a software package.

@@ -1,0 +1,23 @@
+info:
+  name: Batch-delete hosts
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/delete"
+  body:
+    type: json
+    data: |-
+      {
+        "ids": [1, 2, 3]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Delete hosts selected by filter or ids.

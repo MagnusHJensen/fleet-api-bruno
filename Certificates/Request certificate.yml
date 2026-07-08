@@ -1,0 +1,30 @@
+info:
+  name: Request certificate
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/certificate_authorities/:id/request_certificate"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "csr": "-----BEGIN CERTIFICATE REQUEST-----\n...\n-----END CERTIFICATE REQUEST-----",
+        "idp_oauth_url": "https://idp.oauth.com/introspection",
+        "idp_token": "88683de5858044aaacaf4046aeeef778044aaacaf4046",
+        "idp_client_id": "1o2czkDnUVwTqSOc747"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: Request a base64 encoded certificate (.pem).

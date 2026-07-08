@@ -1,0 +1,6 @@
+name: Local
+variables:
+  - name: BASE_URL
+    value: http://localhost:8080/api/latest
+  - name: API_TOKEN
+    value: nLpQW+T7CY51cOB4NMSjnZFEJ096dEGJtyNQMuUOCsoqmYyc5dbnuYB5fSiFSJZAlhnrmYm0obo5BK8p/y+LjA==
