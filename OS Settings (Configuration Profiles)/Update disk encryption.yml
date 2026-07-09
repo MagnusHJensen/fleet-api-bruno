@@ -5,7 +5,7 @@ info:
 
 http:
   method: POST
-  url: "{{base_url}}/api/v1/fleet/disk_encryption"
+  url: "{{base_url}}/fleet/disk_encryption"
   body:
     type: json
     data: |-

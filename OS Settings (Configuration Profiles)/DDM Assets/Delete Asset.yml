@@ -8,7 +8,7 @@ http:
   url: "{{base_url}}/fleet/assets/:asset_uuid"
   params:
     - name: asset_uuid
-      value: ""
+      value: b44b6edb-2877-4d6c-bf13-c3f708ccc1c0
       type: path
   auth: inherit
 

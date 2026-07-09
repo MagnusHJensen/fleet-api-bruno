@@ -5,7 +5,7 @@ info:
 
 http:
   method: POST
-  url: "{{base_url}}/api/v1/fleet/hosts/:id/configuration_profiles/:profile_uuid/resend"
+  url: "{{base_url}}/fleet/hosts/:id/configuration_profiles/:profile_uuid/resend"
   params:
     - name: id
       value: "1"

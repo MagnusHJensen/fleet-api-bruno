@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: "{{base_url}}/api/v1/fleet/configuration_profiles/:profile_uuid"
+  url: "{{base_url}}/fleet/configuration_profiles/:profile_uuid"
   params:
     - name: profile_uuid
       value: uuid

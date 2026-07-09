@@ -12,9 +12,12 @@ http:
       - name: fleet_id
         type: text
         value: ""
+        disabled: true
       - name: asset
         type: file
-        value: []
+        value:
+          - /Users/magnus/Desktop/Fleet resources/Apple/ddm/asset-user-identity.json
+        contentType: application/json; charset=utf-8
   auth: inherit
 
 settings:

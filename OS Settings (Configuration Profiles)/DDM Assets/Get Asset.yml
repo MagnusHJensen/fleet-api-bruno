@@ -12,7 +12,7 @@ http:
       type: query
       disabled: true
     - name: asset_uuid
-      value: ""
+      value: 34a01f53-d558-4e0f-aaab-4abd8057fa9a
       type: path
   auth: inherit
 
