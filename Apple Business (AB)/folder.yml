@@ -1,0 +1,7 @@
+info:
+  name: Apple Business (AB)
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit

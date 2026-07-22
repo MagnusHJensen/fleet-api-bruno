@@ -1,7 +1,7 @@
 info:
   name: App Config spec
   type: http
-  seq: 26
+  seq: 27
 
 http:
   method: PATCH

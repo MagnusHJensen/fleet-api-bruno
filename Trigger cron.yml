@@ -1,7 +1,7 @@
 info:
   name: Trigger cron
   type: http
-  seq: 24
+  seq: 25
 
 http:
   method: GET

@@ -11,7 +11,9 @@ http:
     data:
       - name: profile
         type: file
-        value: []
+        value:
+          - /Users/magnus/code/fleet/file-server/test-declaration.json
+        contentType: application/json; charset=utf-8
       - name: team_id
         type: text
         value: ""
@@ -19,6 +21,7 @@ http:
       - name: labels_include_all
         type: text
         value: test-label
+        disabled: true
   auth: inherit
 
 settings:

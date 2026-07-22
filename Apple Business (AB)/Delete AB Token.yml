@@ -1,0 +1,19 @@
+info:
+  name: Delete AB Token
+  type: http
+  seq: 1
+
+http:
+  method: DELETE
+  url: "{{BASE_URL}}/fleet/ab_tokens/:tokenID"
+  params:
+    - name: tokenID
+      value: "9"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
