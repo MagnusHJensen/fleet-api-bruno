@@ -5,14 +5,17 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/v1/fleet/hosts/:id"
+  url: "{{base_url}}/fleet/hosts/:id?exclude_software=true"
   params:
+    - name: exclude_software
+      value: "true"
+      type: query
     - name: exclude_software
       value: "false"
       type: query
       disabled: true
     - name: id
-      value: "1"
+      value: "9521"
       type: path
   auth: inherit
 

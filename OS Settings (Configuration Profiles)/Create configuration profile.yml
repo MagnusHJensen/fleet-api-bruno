@@ -12,15 +12,21 @@ http:
       - name: profile
         type: file
         value:
-          - /Users/magnus/code/fleet/file-server/test-declaration.json
+          - /Users/magnus/Desktop/Fleet resources/Apple/ddm/fake-watch-enrollment.json
         contentType: application/json; charset=utf-8
       - name: team_id
         type: text
-        value: ""
+        value: "1"
         disabled: true
       - name: labels_include_all
         type: text
         value: test-label
+        disabled: true
+      - name: activation
+        type: file
+        value:
+          - /Users/magnus/Desktop/Fleet resources/Apple/ddm/passcode-activation.json
+        contentType: application/json; charset=utf-8
         disabled: true
   auth: inherit
 

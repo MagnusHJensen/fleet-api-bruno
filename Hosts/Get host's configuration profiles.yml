@@ -5,10 +5,10 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/v1/fleet/hosts/:id/configuration_profiles"
+  url: "{{base_url}}/fleet/hosts/:id/configuration_profiles"
   params:
     - name: id
-      value: "1"
+      value: "9529"
       type: path
   auth: inherit
 

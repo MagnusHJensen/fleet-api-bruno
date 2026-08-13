@@ -5,10 +5,10 @@ info:
 
 http:
   method: DELETE
-  url: "{{base_url}}/api/v1/fleet/hosts/:id/mdm"
+  url: "{{base_url}}/fleet/hosts/:id/mdm"
   params:
     - name: id
-      value: "1"
+      value: "9533"
       type: path
   auth: inherit
 

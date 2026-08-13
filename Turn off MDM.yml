@@ -4,8 +4,12 @@ info:
   seq: 28
 
 http:
-  method: GET
-  url: ""
+  method: DELETE
+  url: "{{BASE_URL}}/fleet/hosts/:id/mdm"
+  params:
+    - name: id
+      value: "9529"
+      type: path
   auth: inherit
 
 settings:

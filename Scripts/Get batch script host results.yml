@@ -5,14 +5,14 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/v1/fleet/scripts/batch/:batch_execution_id/host-results"
+  url: "{{base_url}}/fleet/scripts/batch/:batch_execution_id/host-results"
   params:
     - name: status
       value: ""
       type: query
       disabled: true
     - name: batch_execution_id
-      value: uuid
+      value: "1"
       type: path
   auth: inherit
 

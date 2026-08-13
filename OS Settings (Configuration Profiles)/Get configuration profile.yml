@@ -8,7 +8,7 @@ http:
   url: "{{base_url}}/fleet/configuration_profiles/:profile_uuid"
   params:
     - name: profile_uuid
-      value: uuid
+      value: d65cea0fd-b6c9-40ac-880a-fd064423487c
       type: path
   auth: inherit
 

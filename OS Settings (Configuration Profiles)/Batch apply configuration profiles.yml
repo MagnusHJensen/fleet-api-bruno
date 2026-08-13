@@ -1,7 +1,7 @@
 info:
   name: Batch apply configuration profiles
   type: http
-  seq: 8
+  seq: 9
 
 http:
   method: POST

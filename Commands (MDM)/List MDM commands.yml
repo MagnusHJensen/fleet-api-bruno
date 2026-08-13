@@ -5,14 +5,18 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/v1/fleet/commands"
+  url: "{{base_url}}/fleet/commands"
   params:
+    - name: host_identifier
+      value: 9F2CBFAC-D79E-5CCC-8E30-DB0D7B7A867F:AF46BFD8-1B5B-486B-B362-42AACEB14428
+      type: query
+      disabled: true
     - name: page
       value: "0"
       type: query
       disabled: true
     - name: per_page
-      value: "20"
+      value: "1000"
       type: query
       disabled: true
   auth: inherit

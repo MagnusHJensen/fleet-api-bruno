@@ -1,0 +1,19 @@
+info:
+  name: Desktop Summary
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{BASE_URL}}/fleet/device/:token/desktop"
+  params:
+    - name: token
+      value: e0ab28fd-bac2-44d3-98bd-f0a1439330cd
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

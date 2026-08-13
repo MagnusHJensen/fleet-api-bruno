@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {
-        "ids": [9521]
+        "ids": [9529, 9483, 9532, 9521]
       }
   auth: inherit
 
