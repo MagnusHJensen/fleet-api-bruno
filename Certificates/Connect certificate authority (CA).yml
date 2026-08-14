@@ -28,4 +28,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: Connect Fleet to a certificate authority (CA).
+docs: https://fleetdm.com/docs/rest-api/rest-api#connect-certificate-authority-ca

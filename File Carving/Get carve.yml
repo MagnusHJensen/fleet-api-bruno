@@ -18,4 +18,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: Retrieves the specified carve.
+docs: https://fleetdm.com/docs/rest-api/rest-api#get-carve

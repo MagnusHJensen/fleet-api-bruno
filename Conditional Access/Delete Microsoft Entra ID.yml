@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: "{{base_url}}/api/v1/conditional-access/microsoft"
+  url: "{{base_url}}/api/v1/fleet/conditional-access/microsoft"
   auth: inherit
 
 settings:
@@ -14,4 +14,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: Disconnects Fleet from Entra.
+docs: https://fleetdm.com/docs/rest-api/rest-api#delete-microsoft-entra-id

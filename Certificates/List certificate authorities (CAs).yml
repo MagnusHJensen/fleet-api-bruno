@@ -14,4 +14,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: List all certificate authorities.
+docs: https://fleetdm.com/docs/rest-api/rest-api#list-certificate-authorities-cas

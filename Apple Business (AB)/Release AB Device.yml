@@ -5,7 +5,7 @@ info:
 
 http:
   method: POST
-  url: "{{BASE_URL}}/fleet/hosts/release_ab"
+  url: "{{BASE_URL}}/api/latest/fleet/hosts/release_ab"
   body:
     type: json
     data: |-

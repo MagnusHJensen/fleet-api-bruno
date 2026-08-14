@@ -1,0 +1,72 @@
+info:
+  name: Get chart data
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/api/v1/fleet/charts/:metric?days=7"
+  params:
+    - name: days
+      value: "7"
+      type: query
+    - name: resolution
+      value: ""
+      type: query
+      disabled: true
+    - name: tz_offset
+      value: ""
+      type: query
+      disabled: true
+    - name: fleet_id
+      value: ""
+      type: query
+      disabled: true
+    - name: label_ids
+      value: 1,2
+      type: query
+      disabled: true
+    - name: platforms
+      value: darwin,windows,linux,chrome
+      type: query
+      disabled: true
+    - name: include_host_ids
+      value: 1,2
+      type: query
+      disabled: true
+    - name: exclude_host_ids
+      value: 1,2
+      type: query
+      disabled: true
+    - name: software_filters
+      value: ""
+      type: query
+      disabled: true
+    - name: has_known_exploit
+      value: ""
+      type: query
+      disabled: true
+    - name: epss_min
+      value: ""
+      type: query
+      disabled: true
+    - name: epss_max
+      value: ""
+      type: query
+      disabled: true
+    - name: exclude_vulnerabilities
+      value: ""
+      type: query
+      disabled: true
+    - name: metric
+      value: uptime
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: https://fleetdm.com/docs/rest-api/rest-api#get-chart-data

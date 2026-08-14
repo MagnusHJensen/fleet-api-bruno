@@ -11,9 +11,10 @@ http:
     data: |-
       {
         "name": "wifi-certificate",
-        "team_id": 1,
+        "fleet_id": 1,
         "certificate_authority_id": 1,
-        "subject_name": "/CN=$FLEET_VAR_HOST_END_USER_IDP_USERNAME/OU=$FLEET_VAR_HOST_UUID/ST=$FLEET_VAR_HOST_HARDWARE_SERIAL"
+        "subject_name": "CN=$FLEET_VAR_HOST_END_USER_IDP_USERNAME,OU=$FLEET_VAR_HOST_UUID/ST=$FLEET_VAR_HOST_HARDWARE_SERIAL",
+        "subject_alternative_name": "DNS=wifi.example.com,UPN=$FLEET_VAR_HOST_END_USER_IDP_USERNAME"
       }
   auth: inherit
 
@@ -23,4 +24,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: Add a certificate template to deploy a certificate to all hosts on the team.
+docs: https://fleetdm.com/docs/rest-api/rest-api#add-certificate-template

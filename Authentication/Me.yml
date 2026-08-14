@@ -5,7 +5,12 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/v1/fleet/me"
+  url: "{{base_url}}/api/latest/fleet/me"
+  params:
+    - name: include_ui_settings
+      value: "true"
+      type: query
+      disabled: true
   auth: inherit
 
 settings:

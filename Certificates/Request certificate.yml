@@ -8,7 +8,7 @@ http:
   url: "{{base_url}}/api/v1/fleet/certificate_authorities/:id/request_certificate"
   params:
     - name: id
-      value: "1"
+      value: "100"
       type: path
   body:
     type: json
@@ -17,7 +17,8 @@ http:
         "csr": "-----BEGIN CERTIFICATE REQUEST-----\n...\n-----END CERTIFICATE REQUEST-----",
         "idp_oauth_url": "https://idp.oauth.com/introspection",
         "idp_token": "88683de5858044aaacaf4046aeeef778044aaacaf4046",
-        "idp_client_id": "1o2czkDnUVwTqSOc747"
+        "idp_client_id": "1o2czkDnUVwTqSOc747",
+        "return_pem_certificate": false
       }
   auth: inherit
 
@@ -27,4 +28,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: Request a base64 encoded certificate (.pem).
+docs: https://fleetdm.com/docs/rest-api/rest-api#request-certificate

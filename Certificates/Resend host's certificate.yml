@@ -1,0 +1,24 @@
+info:
+  name: Resend host's certificate
+  type: http
+  seq: 11
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/hosts/:host_id/certificates/:certificate_template_id/resend"
+  params:
+    - name: host_id
+      value: "1"
+      type: path
+    - name: certificate_template_id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: https://fleetdm.com/docs/rest-api/rest-api#resend-hosts-certificate

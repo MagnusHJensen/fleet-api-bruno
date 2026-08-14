@@ -1,0 +1,45 @@
+info:
+  name: List policy automation activities
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{base_url}}/api/latest/fleet/policies/:policyID/automation_activities?page=0&per_page=10&order_key=created_at&order_direction=desc"
+  params:
+    - name: status
+      value: ""
+      type: query
+      disabled: true
+    - name: query
+      value: ""
+      type: query
+      disabled: true
+    - name: page
+      value: "0"
+      type: query
+    - name: per_page
+      value: "10"
+      type: query
+    - name: order_key
+      value: created_at
+      type: query
+    - name: order_direction
+      value: desc
+      type: query
+    - name: after
+      value: ""
+      type: query
+      disabled: true
+    - name: policyID
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: https://fleetdm.com/docs/rest-api/rest-api#list-policy-automation-activities

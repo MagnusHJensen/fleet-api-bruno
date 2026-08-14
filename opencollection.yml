@@ -31,6 +31,8 @@ docs:
     All API requests require API token authentication unless noted. Include the token in the Authorization header:
 
     Authorization: Bearer <your token>
+
+    The BASE_URL, should be in the following format: `https://<your_fleet_server>.com`
   type: text/markdown
 bundled: false
 extensions:

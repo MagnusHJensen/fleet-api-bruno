@@ -14,4 +14,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: Download the macOS configuration profile for Okta conditional access.
+docs: https://fleetdm.com/docs/rest-api/rest-api#get-okta-configuration-profile

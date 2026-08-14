@@ -26,4 +26,4 @@ settings:
   followRedirects: true
   maxRedirects: 5
 
-docs: Update a certificate authority configuration.
+docs: https://fleetdm.com/docs/rest-api/rest-api#update-certificate-authority-ca

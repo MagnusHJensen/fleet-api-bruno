@@ -1,0 +1,25 @@
+info:
+  name: Reset policy results
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{base_url}}/api/latest/fleet/policies/:policyID/reset"
+  params:
+    - name: host_id
+      value: ""
+      type: query
+      disabled: true
+    - name: policyID
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: https://fleetdm.com/docs/rest-api/rest-api#reset-policy-results
