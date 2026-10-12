@@ -5,12 +5,17 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/v1/fleet/hosts/:id/encryption_key"
+  url: "{{base_url}}/api/latest/fleet/hosts/:id/encryption_key?archived_can_fallback_to_serial=true"
   params:
+    - name: archived_can_fallback_to_serial
+      value: "true"
+      type: query
     - name: id
-      value: "1"
+      value: "9577"
       type: path
-  auth: inherit
+  auth:
+    type: bearer
+    token: YbxjUE+Sz7CBViIwWPghai7PcjL9AapDnZgibnvERHf8+gVhDUSTNJAeKXnpITPm/N0ayfZihY019bRKplCxtw==
 
 settings:
   encodeUrl: true

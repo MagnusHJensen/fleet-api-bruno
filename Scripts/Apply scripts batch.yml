@@ -1,0 +1,34 @@
+info:
+  name: Apply scripts batch
+  type: http
+  seq: 15
+
+http:
+  method: POST
+  url: "{{base_url}}/api/latest/fleet/scripts/batch?fleet_name=Gitops Team"
+  params:
+    - name: fleet_name
+      value: Gitops Team
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "scripts": [
+          {
+            "name": "Good.sh",
+            "script_contents": "IyEvYmluL2Jhc2gKCmVjaG8gJEZMRUVUX1ZBUl9IT1NUX1VVSUQKZWNobyAkRkxFRVRfVkFUX0hPU1RfUExBVEZPUk0KZWNobyAkRkxFRVRfVkFSX0hPU1RfRU5EX1VTRVJfSURQX1VTRVJOQU1FIAoKcXVpdF9hcHBsaWNhdGlvbigpIHsKICBsb2NhbCBidW5kbGVfaWQ9IiQxIgogIGxvY2FsIHRpbWVvdXRfZHVyYXRpb249MTAKCiAgIyBjaGVjayBpZiB0aGUgYXBwbGljYXRpb24gaXMgcnVubmluZwogIGxvY2FsIGFwcF9ydW5uaW5nCiAgYXBwX3J1bm5pbmc9JChvc2FzY3JpcHQgLWUgImFwcGxpY2F0aW9uIGlkICIkYnVuZGxlX2lkIiBpcyBydW5uaW5nIiAyPi9kZXYvbnVsbCkKICBpZiBbWyAiJGFwcF9ydW5uaW5nIiAhPSAidHJ1ZSIgXV07IHRoZW4KICAgIHJldHVybgogIGZpCgogIGxvY2FsIGNvbnNvbGVfdXNlcgogIGNvbnNvbGVfdXNlcj0kKHN0YXQgLWYgIiVTdSIgL2Rldi9jb25zb2xlKQogIGlmIFtbICRFVUlEIC1lcSAwICYmICIkY29uc29sZV91c2VyIiA9PSAicm9vdCIgXV07IHRoZW4KICAgIGVjaG8gIk5vdCBsb2dnZWQgaW50byBhIG5vbi1yb290IEdVSTsgc2tpcHBpbmcgcXVpdHRpbmcgYXBwbGljYXRpb24gSUQgJyRidW5kbGVfaWQnLiIKICAgIHJldHVybgogIGZpCgogIGVjaG8gIlF1aXR0aW5nIGFwcGxpY2F0aW9uICckYnVuZGxlX2lkJy4uLiIKCiAgIyB0cnkgdG8gcXVpdCB0aGUgYXBwbGljYXRpb24gd2l0aGluIHRoZSB0aW1lb3V0IHBlcmlvZAogIGxvY2FsIHF1aXRfc3VjY2Vzcz1mYWxzZQogIFNFQ09ORFM9MAogIHdoaWxlICgoIFNFQ09ORFMgPCB0aW1lb3V0X2R1cmF0aW9uICkpOyBkbwogICAgaWYgb3Nhc2NyaXB0IC1lICJ0ZWxsIGFwcGxpY2F0aW9uIGlkICIkYnVuZGxlX2lkIiB0byBxdWl0IiA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICAgICAgaWYgISBwZ3JlcCAtZiAiJGJ1bmRsZV9pZCIgPi9kZXYvbnVsbCAyPiYxOyB0aGVuCiAgICAgICAgZWNobyAiQXBwbGljYXRpb24gJyRidW5kbGVfaWQnIHF1aXQgc3VjY2Vzc2Z1bGx5LiIKICAgICAgICBxdWl0X3N1Y2Nlc3M9dHJ1ZQogICAgICAgIGJyZWFrCiAgICAgIGZpCiAgICBmaQogICAgc2xlZXAgMQogIGRvbmUKCiAgaWYgW1sgIiRxdWl0X3N1Y2Nlc3MiID0gZmFsc2UgXV07IHRoZW4KICAgIGVjaG8gIkFwcGxpY2F0aW9uICckYnVuZGxlX2lkJyBkaWQgbm90IHF1aXQuIgogIGZpCn0KCnF1aXRfYXBwbGljYXRpb24gJ2NvbS4xcGFzc3dvcmQuMXBhc3N3b3JkJwppbnN0YWxsZXIgLXBrZyAiJElOU1RBTExFUl9QQVRIIiAtdGFyZ2V0IC8KCg=="
+          },
+          {
+            "name": "bad.sh",
+            "script_contents": "IyEvYmluL2Jhc2gKCmVjaG8gJEZMRUVUX1ZBUl9DRVJUSUZJQ0FURV9SRU5FV0FMX0lECmVjaG8gJEZMRUVUX1ZBVF9IT1NUX1BMQVRGT1JNCmVjaG8gJEZMRUVUX1ZBUl9IT1NUX0VORF9VU0VSX0lEUF9VU0VSTkFNRQo="
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

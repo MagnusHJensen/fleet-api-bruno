@@ -7,6 +7,10 @@ http:
   method: GET
   url: "{{base_url}}/api/v1/fleet/team/:team_id/policies/count"
   params:
+    - name: automation_type
+      value: profiles
+      type: query
+      disabled: true
     - name: team_id
       value: "1"
       type: path

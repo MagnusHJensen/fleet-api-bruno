@@ -5,13 +5,13 @@ info:
 
 http:
   method: POST
-  url: "{{base_url}}/fleet/hosts/:id/configuration_profiles/:profile_uuid/resend"
+  url: "{{base_url}}/api/latest/fleet/hosts/:id/configuration_profiles/:profile_uuid/resend"
   params:
     - name: id
-      value: "1"
+      value: "9533"
       type: path
     - name: profile_uuid
-      value: uuid
+      value: abd911d86-61b1-11f0-b73f-66f6111d69cf
       type: path
   auth: inherit
 

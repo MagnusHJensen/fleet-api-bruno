@@ -1,0 +1,27 @@
+info:
+  name: Set default token
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: "{{base_url}}/api/latest/fleet/ab_tokens/:id/default"
+  params:
+    - name: id
+      value: "10"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "default": true
+      }
+  auth:
+    type: bearer
+    token: "{{WORKSTATIONS_ADMIN}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

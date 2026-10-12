@@ -1,0 +1,29 @@
+info:
+  name: Policies SPEC
+  type: http
+  seq: 14
+
+http:
+  method: POST
+  url: "{{base_url}}/api/v1/fleet/spec/policies"
+  body:
+    type: json
+    data: |-
+      {
+        "specs": [
+            {
+              "name": "Test cross-team script policy",
+              "query": "SELECT 1 FROM osquery_info WHERE start_time > 1;",
+              "description": "Testing script_id team validation bypass",
+              "platform": "darwin",
+              "script_id": 1
+            }
+          ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

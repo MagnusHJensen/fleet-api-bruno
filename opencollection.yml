@@ -43,3 +43,4 @@ extensions:
     presets:
       request:
         type: http
+        url: "{{base_url}}/api/latest/fleet/"

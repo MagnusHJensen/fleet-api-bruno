@@ -5,30 +5,24 @@ info:
 
 http:
   method: POST
-  url: "{{base_url}}/fleet/configuration_profiles/batch?fleet_id=1"
+  url: "{{base_url}}/api/latest/fleet/configuration_profiles/batch?fleet_id=1&dry_run=true"
   params:
-    - name: dry_run
-      value: "true"
-      type: query
-      disabled: true
     - name: fleet_id
       value: "1"
+      type: query
+    - name: dry_run
+      value: "true"
       type: query
   body:
     type: json
     data: |-
       {
           "configuration_profiles": [
-              {
-                  "profile": "ewogICAgIlR5cGUiOiAiY29tLmFwcGxlLmNvbmZpZ3VyYXRpb24uc29mdHdhcmV1cGRhdGUuZW5mb3JjZW1lbnQuc3BlY2lmaWMiLAogICAgIklkZW50aWZpZXIiOiAiT1MgVXBkYXRlcyIsCiAgICAiUGF5bG9hZCI6IHsKICAgICAgICAiVGFyZ2V0T1NWZXJzaW9uIjogIjI2IgogICAgfQp9",
-                  "display_name": "OS Updates Apple",
-                  "labels_include_any": ["no-match-manual"],
-                  "labels_include_all": ["both-match-manual"]
-              },
-              {
-                  "profile": "ewogICAgIlR5cGUiOiAiY29tLmFwcGxlLmNvbmZpZ3VyYXRpb24uc29mdHdhcmV1cGRhdGUuZW5mb3JjZW1lbnQuc3BlY2lmaWMiLAogICAgIklkZW50aWZpZXIiOiAiT1MgVXBkYXRlcyAyIiwKICAgICJQYXlsb2FkIjogewogICAgICAgICJUYXJnZXRPU1ZlcnNpb24iOiAiMjYiCiAgICB9Cn0=",
-                  "display_name": "OS Updates Apple 2"
-              }
+            {
+              "profile": "PFJlcGxhY2U+CiAgPEl0ZW0+CiAgICA8TWV0YT4KICAgICAgPEZvcm1hdCB4bWxucz0ic3luY21sOm1ldGluZiI+aW50PC9Gb3JtYXQ+CiAgICA8L01ldGE+CiAgICA8VGFyZ2V0PgogICAgICA8TG9jVVJJPi4vRGV2aWNlL1ZlbmRvci9NU0ZUL1BvbGljeS9Db25maWcvQXVkaXQvQWNjb3VudExvZ29uTG9nb2ZmX0F1ZGl0TG9nb248L0xvY1VSST4KICAgIDwvVGFyZ2V0PgogICAgPERhdGE+MzwvRGF0YT4KICA8L0l0ZW0+CjwvUmVwbGFjZT4=",
+              "name": "Win profile",
+              "self_service": true
+            }
           ]
       }
   auth: inherit

@@ -6,6 +6,11 @@ info:
 http:
   method: GET
   url: "{{base_url}}/api/v1/fleet/policies/count"
+  params:
+    - name: automation_type
+      value: profiles
+      type: query
+      disabled: true
   auth: inherit
 
 settings:

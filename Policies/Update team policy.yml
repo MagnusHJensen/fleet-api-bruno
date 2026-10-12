@@ -11,14 +11,13 @@ http:
       value: "1"
       type: path
     - name: policy_id
-      value: "1"
+      value: "868"
       type: path
   body:
     type: json
     data: |-
       {
-        "name": "Updated Policy",
-        "description": "Updated description"
+        "profile_uuid": "a8ba46fd4-8c82-483b-a15f-81e9e2df0ab9"
       }
   auth: inherit
 

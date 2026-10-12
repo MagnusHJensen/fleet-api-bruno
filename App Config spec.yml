@@ -5,7 +5,7 @@ info:
 
 http:
   method: PATCH
-  url: "{{base_url}}/fleet/config"
+  url: "{{base_url}}/api/v1/fleet/config"
   params:
     - name: dry_run
       value: "true"
@@ -15,13 +15,9 @@ http:
     type: json
     data: |-
       {
-        "mdm": {
-          "apple_account_provisioning": {
-            "oauth_idp_token_url": "{{PSSO_TOKEN_BASE_URL}}/oauth2/default/v1/token",
-            "oauth_idp_client_id": "{{PSSO_CLIENT_ID}}",
-            "oauth_idp_client_secret": "{{PSSO_CLIENT_SECRET}}"
-          }
-        }  
+        "auth": {
+          "use_one_time_enroll_secrets": true
+        }
       }
   auth: inherit
 

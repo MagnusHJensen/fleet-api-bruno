@@ -1,0 +1,22 @@
+info:
+  name: Install self service profile
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{base_url}}/api/latest/fleet/device/:token/configuration_profiles/:profile_uuid/install"
+  params:
+    - name: token
+      value: 5dee2cd5-f26d-4794-8a97-e68c10cc3c90
+      type: path
+    - name: profile_uuid
+      value: ad47fd11f-67f6-4d12-b0ef-ce2bd1ac1b91
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -5,15 +5,14 @@ info:
 
 http:
   method: POST
-  url: "{{base_url}}/fleet/configuration_profiles"
+  url: "{{base_url}}/api/latest/fleet/configuration_profiles"
   body:
     type: multipart-form
     data:
       - name: profile
         type: file
         value:
-          - /Users/magnus/Desktop/Fleet resources/Apple/ddm/fake-watch-enrollment.json
-        contentType: application/json; charset=utf-8
+          - /Users/magnus/Desktop/Fleet resources/Apple/profiles/limit-ad-tracking.mobileconfig
       - name: team_id
         type: text
         value: "1"
@@ -28,6 +27,12 @@ http:
           - /Users/magnus/Desktop/Fleet resources/Apple/ddm/passcode-activation.json
         contentType: application/json; charset=utf-8
         disabled: true
+      - name: self_service
+        type: text
+        value: "true"
+      - name: hidden
+        type: text
+        value: "true"
   auth: inherit
 
 settings:

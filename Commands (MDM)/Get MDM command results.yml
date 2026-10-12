@@ -5,12 +5,11 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/fleet/commands/results"
+  url: "{{base_url}}/api/v1/fleet/commands/results?command_uuid=ae3dc5d7-88ef-4b72-915f-b3ed62dd3fb2"
   params:
     - name: command_uuid
-      value: 673c2282-1a06-4594-af69-4e25f74c1407
+      value: ae3dc5d7-88ef-4b72-915f-b3ed62dd3fb2
       type: query
-      disabled: true
     - name: host_identifier
       value: "9479"
       type: query

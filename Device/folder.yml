@@ -1,0 +1,9 @@
+info:
+  name: Device
+  type: folder
+  seq: 32
+
+request:
+  variables:
+    - name: TOKEN
+      value: 2622bf29-654f-4f64-bb41-513e32cd21ea

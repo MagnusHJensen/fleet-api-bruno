@@ -5,12 +5,11 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/fleet/configuration_profiles"
+  url: "{{base_url}}/api/latest/fleet/configuration_profiles?fleet_id=1"
   params:
-    - name: team_id
+    - name: fleet_id
       value: "1"
       type: query
-      disabled: true
     - name: page
       value: "0"
       type: query

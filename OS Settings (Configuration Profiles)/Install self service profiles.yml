@@ -1,0 +1,22 @@
+info:
+  name: Install self service profiles
+  type: http
+  seq: 15
+
+http:
+  method: POST
+  url: "{{base_url}}/api/latest/fleet/hosts/:hostID/configuration_profiles/:profileUUID/install"
+  params:
+    - name: hostID
+      value: "9584"
+      type: path
+    - name: profileUUID
+      value: a324078d5-9d05-4127-8e2f-4449324e3950
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -5,8 +5,12 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/fleet/hosts?mdm_enrollment_status=unenrolled"
+  url: "{{base_url}}/api/latest/fleet/hosts"
   params:
+    - name: mdm_enrollment_status
+      value: test
+      type: query
+      disabled: true
     - name: page
       value: "0"
       type: query
@@ -63,9 +67,6 @@ http:
       value: ""
       type: query
       disabled: true
-    - name: mdm_enrollment_status
-      value: unenrolled
-      type: query
     - name: low_disk_space
       value: ""
       type: query

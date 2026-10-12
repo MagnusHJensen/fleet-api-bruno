@@ -14,12 +14,16 @@ http:
     type: json
     data: |-
       {
-        "name": "Gatekeeper enabled",
-        "query": "SELECT 1 FROM gatekeeper WHERE assessments_enabled = 1;",
-        "description": "Checks if gatekeeper is enabled on macOS devices",
-        "resolution": "Fix with these steps...",
-        "platform": "darwin",
-        "critical": false
+        "name": "Fake Policy 4",
+        "description": "",
+        "query": "SELECT 1 FROM osquery_info WHERE start_time > 1;",
+        "resolution": "",
+        "critical": false,
+        "labels_include_any": [],
+        "labels_include_all": [],
+        "labels_exclude_any": [],
+        "labels_exclude_all": [],
+        "profile_uuid": "fake"
       }
   auth: inherit
 

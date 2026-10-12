@@ -5,8 +5,11 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/fleet/hosts/count?mdm_enrollment_status=manual&status=online"
+  url: "{{base_url}}/api/latest/fleet/hosts/count?mdm_enrollment_status=enrolled"
   params:
+    - name: mdm_enrollment_status
+      value: enrolled
+      type: query
     - name: query
       value: ""
       type: query
@@ -27,12 +30,10 @@ http:
       value: ""
       type: query
       disabled: true
-    - name: mdm_enrollment_status
-      value: manual
-      type: query
     - name: status
       value: online
       type: query
+      disabled: true
   auth: inherit
 
 settings:

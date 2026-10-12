@@ -5,10 +5,10 @@ info:
 
 http:
   method: PATCH
-  url: "{{base_url}}/fleet/configuration_profiles/:uuid"
+  url: "{{base_url}}/api/latest/fleet/configuration_profiles/:uuid"
   params:
     - name: uuid
-      value: dc4fa9695-9af4-4d36-96e5-ac9223f58615
+      value: abd911d86-61b1-11f0-b73f-66f6111d69cf
       type: path
   body:
     type: multipart-form
@@ -16,12 +16,12 @@ http:
       - name: profile
         type: file
         value:
-          - /Users/magnus/Desktop/Fleet resources/Apple/ddm/echo-asset.json
-        contentType: application/json; charset=utf-8
+          - /Users/magnus/Desktop/Fleet resources/Apple/profiles/safari-homepage.mobileconfig
         disabled: true
       - name: activation
         type: text
         value: ""
+        disabled: true
       - name: labels_include_all
         type: text
         value: ""
@@ -34,6 +34,13 @@ http:
         type: text
         value: ""
         disabled: true
+      - name: hidden
+        type: text
+        value: "true"
+        disabled: true
+      - name: self_service
+        type: text
+        value: "true"
   auth: inherit
 
 settings:

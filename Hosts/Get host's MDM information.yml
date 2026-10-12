@@ -8,7 +8,7 @@ http:
   url: "{{base_url}}/api/v1/fleet/hosts/:id/mdm"
   params:
     - name: id
-      value: "1"
+      value: "9558"
       type: path
   auth: inherit
 

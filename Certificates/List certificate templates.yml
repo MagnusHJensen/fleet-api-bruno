@@ -5,12 +5,11 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/v1/fleet/certificates?page=0&per_page=10"
+  url: "{{base_url}}/api/v1/fleet/certificates?fleet_id=0&page=0&per_page=10"
   params:
     - name: fleet_id
-      value: ""
+      value: "0"
       type: query
-      disabled: true
     - name: page
       value: "0"
       type: query

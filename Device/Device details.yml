@@ -1,0 +1,19 @@
+info:
+  name: Device details
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{base_url}}/api/latest/fleet/device/:token"
+  params:
+    - name: token
+      value: 5dee2cd5-f26d-4794-8a97-e68c10cc3c90
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

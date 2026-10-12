@@ -5,10 +5,10 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/fleet/configuration_profiles/:profile_uuid"
+  url: "{{base_url}}/api/latest/fleet/configuration_profiles/:profile_uuid"
   params:
     - name: profile_uuid
-      value: d65cea0fd-b6c9-40ac-880a-fd064423487c
+      value: ad47fd11f-67f6-4d12-b0ef-ce2bd1ac1b91
       type: path
   auth: inherit
 

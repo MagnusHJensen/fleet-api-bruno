@@ -1,0 +1,19 @@
+info:
+  name: Bypass Conditional Access
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{base_url}}/api/latest/fleet/device/:token/bypass_conditional_access"
+  params:
+    - name: token
+      value: D358AE61-52EA-4A2B-83FE-5FB9D3665D40
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

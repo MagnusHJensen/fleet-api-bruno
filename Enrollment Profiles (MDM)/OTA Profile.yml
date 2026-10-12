@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: "{{FLEET_API_BASE_URL}}/fleet/enrollment_profiles/ota?enroll_secret=abcd"
+  url: "{{base_url}}/api/latest/fleet/enrollment_profiles/ota?enroll_secret=abcd"
   params:
     - name: enroll_secret
       value: abcd

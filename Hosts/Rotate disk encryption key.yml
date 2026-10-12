@@ -1,0 +1,19 @@
+info:
+  name: Rotate disk encryption key
+  type: http
+  seq: 39
+
+http:
+  method: POST
+  url: "{{base_url}}/api/latest/fleet/hosts/:hostID/encryption_key/rotate"
+  params:
+    - name: hostID
+      value: "9584"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
